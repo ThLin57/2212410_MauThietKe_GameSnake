@@ -1,0 +1,88 @@
+.root {
+    font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #0a3d0a 0%, #051a05 100%);
+}
+
+.label {
+    -fx-text-fill: #e8f5e8;
+    -fx-font-size: 13px;
+}
+
+.section-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #80ff80;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(128, 255, 128, 0.5), 5, 0.5, 0, 0);
+}
+
+.status-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #66ff66;
+    -fx-effect: dropshadow(gaussian, rgba(102, 255, 102, 0.6), 8, 0.6, 0, 0);
+    -fx-padding: 10;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #2d8f4d 0%, #1e6e38 100%);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 12 20;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 4, 0.5, 0, 2);
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #3aa85f 0%, #2a8049 100%);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 6, 0.6, 0, 3);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #1e6e38 0%, #2d8f4d 100%);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 2, 0.3, 0, 1);
+}
+
+.button:disabled {
+    -fx-background-color: linear-gradient(to bottom, #1a4d2d 0%, #0f3821 100%);
+    -fx-text-fill: #6b8c7b;
+    -fx-opacity: 0.6;
+}
+
+#gameCanvas {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.7), 15, 0.5, 0, 5);
+}
+
+.separator {
+    -fx-background-color: #2d8f4d;
+}
+
+.separator .line {
+    -fx-border-color: #2d8f4d;
+    -fx-border-width: 1;
+}
+
+/* Score panel styling */
+#scoreLabel {
+    -fx-text-fill: #ffff66;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 102, 0.6), 5, 0.5, 0, 0);
+}
+
+/* Side panel background */
+.vbox {
+    -fx-background-color: rgba(15, 50, 15, 0.8);
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0.4, 0, 0);
+}
+
+/* Bottom panel background */
+.hbox {
+    -fx-background-color: rgba(15, 50, 15, 0.8);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0.3, 0, -2);
+}

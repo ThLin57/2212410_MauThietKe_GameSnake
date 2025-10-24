@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+
+<BorderPane fx:id="rootPane" prefHeight="560.0" prefWidth="850.0" styleClass="root" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.snake_game.PrimaryController">
+   <center>
+      <VBox alignment="CENTER" spacing="15.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets top="20.0" right="20.0" bottom="20.0" left="20.0" />
+         </padding>
+         <children>
+            <Label text="🐍 SNAKE GAME 🐍" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #80ff80; -fx-effect: dropshadow(gaussian, rgba(128, 255, 128, 0.8), 10, 0.7, 0, 0);" />
+            <Canvas fx:id="gameCanvas" width="500.0" height="400.0" />
+         </children>
+      </VBox>
+   </center>
+   <right>
+      <VBox spacing="15.0" alignment="TOP_CENTER" prefWidth="250.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets top="20.0" right="20.0" bottom="20.0" left="20.0" />
+         </padding>
+         <children>
+            <Label fx:id="statusLabel" text="Ready" styleClass="status-label" />
+            <Separator />
+            
+            <VBox spacing="10.0">
+               <children>
+                  <Button fx:id="startButton" text="🎮 Start Game" onAction="#handleStart" maxWidth="Infinity" prefHeight="45.0" />
+                  <Button fx:id="pauseButton" text="⏸ Pause" onAction="#handlePause" maxWidth="Infinity" prefHeight="45.0" />
+                  <Button fx:id="restartButton" text="🔄 Restart" onAction="#handleRestart" maxWidth="Infinity" prefHeight="45.0" />
+                  <Button fx:id="exitButton" text="❌ Exit" onAction="#handleExit" maxWidth="Infinity" prefHeight="45.0" />
+               </children>
+            </VBox>
+            
+            <Separator />
+            
+            <VBox spacing="8.0">
+               <children>
+                  <Label text="🎮 Controls" styleClass="section-title" />
+                  <Label text="⬆️⬇️⬅️➡️  Arrow Keys" style="-fx-font-size: 12px;" />
+                  <Label text="W A S D  Move" style="-fx-font-size: 12px;" />
+                  <Label text="SPACE  Pause/Resume" style="-fx-font-size: 12px;" />
+                  <Label text="ENTER  Restart Game" style="-fx-font-size: 12px;" />
+               </children>
+            </VBox>
+            
+            <Region VBox.vgrow="ALWAYS" />
+            
+            <VBox spacing="8.0" style="-fx-background-color: rgba(45, 143, 77, 0.2); -fx-background-radius: 8; -fx-padding: 12;">
+               <children>
+                  <Label text="📊 Game Stats" styleClass="section-title" />
+                  <HBox spacing="8.0" alignment="CENTER_LEFT">
+                     <children>
+                        <Label text="Score:" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+                        <Label fx:id="scoreLabel" text="0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #ffff66;" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </right>
+</BorderPane>
